@@ -2,7 +2,6 @@
 
 [![Test status](https://img.shields.io/github/actions/workflow/status/mlange-42/ark-pixel/tests.yml?branch=main&label=Tests&logo=github)](https://github.com/mlange-42/ark-pixel/actions/workflows/tests.yml)
 [![Coverage Status](https://badge.coveralls.io/repos/github/mlange-42/ark-pixel/badge.svg?branch=main)](https://badge.coveralls.io/github/mlange-42/ark-pixel?branch=main)
-[![Go Report Card](https://goreportcard.com/badge/github.com/mlange-42/ark-pixel)](https://goreportcard.com/report/github.com/mlange-42/ark-pixel)
 [![Go Reference](https://pkg.go.dev/badge/github.com/mlange-42/ark-pixel.svg)](https://pkg.go.dev/github.com/mlange-42/ark-pixel)
 [![GitHub](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/mlange-42/ark-pixel)
 [![MIT license](https://img.shields.io/github/license/mlange-42/ark-pixel)](https://github.com/mlange-42/ark-pixel/blob/main/LICENSE)
