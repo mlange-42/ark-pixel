@@ -30,17 +30,16 @@ func calcScaleCorrection() float64 {
 
 // Calculate the optimal step size for axis ticks.
 func calcTicksStep(max float64, desired int) float64 {
-	steps := float64(desired)
-	approxStep := float64(max) / (steps - 1)
-	stepPower := math.Pow(10, -math.Floor(math.Log10(approxStep)))
-	normalizedStep := approxStep * stepPower
+	approxStep := max / float64(desired-1)
+	power := math.Pow(10, math.Floor(math.Log10(approxStep)))
+	normalizedStep := approxStep / power
 	for _, s := range preferredTicks {
 		if s >= normalizedStep {
 			normalizedStep = s
 			break
 		}
 	}
-	return normalizedStep / stepPower
+	return normalizedStep * power
 }
 
 // Calculate TPS when increasing/decreasing it.

@@ -40,8 +40,8 @@ github.com/mazznoer/colorgrad v0.11.1 h1:PPSOg+wFXwjSfLIm2nj9hrW1SG8cmWswpYytfVJ
 github.com/mazznoer/colorgrad v0.11.1/go.mod h1:aZCwErnvmDKAjiqKgzIuIwQUerRDbv4/XXRzIwAUyeY=
 github.com/mazznoer/csscolorparser v0.1.8 h1:i7w3wHW99d0q0KZv1ONkU/efXFAKcw1mgEgW6gj8KUA=
 github.com/mazznoer/csscolorparser v0.1.8/go.mod h1:OQRVvgCyHDCAquR1YWfSwwaDcM0LhnSffGnlbOew/3I=
-github.com/mlange-42/ark v0.8.0 h1:8VzpLNTrcYcYZolcaZ/NHHv9fWdgbI98v86CenHILwA=
-github.com/mlange-42/ark v0.8.0/go.mod h1:gkS9cuklENPTmSjL2z4DcJgJsIVqF1yNwFlx48Hz/Sw=
+github.com/mlange-42/ark v0.8.4 h1:7ol926oWiJx2vR29YJc4JJOhTtsZLsRXwLJuZdTiOfo=
+github.com/mlange-42/ark v0.8.4/go.mod h1:gkS9cuklENPTmSjL2z4DcJgJsIVqF1yNwFlx48Hz/Sw=
 github.com/mlange-42/ark-tools v0.3.1 h1:D86BBrbaHsM6yMTfEvm/VH2dDCntuu4f3GW82q9pU2M=
 github.com/mlange-42/ark-tools v0.3.1/go.mod h1:ukUgVqzix8pFDuX1LXaP76rtAJOpkSgsWmr2hzq9YgA=
 github.com/pkg/errors v0.9.1 h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=
