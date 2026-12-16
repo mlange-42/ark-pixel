@@ -1,5 +1,11 @@
 # Changelog
 
+## [[v0.1.7]](https://github.com/mlange-42/ark-pixel/compare/v0.1.6...v0.1.7)
+
+### Bugfixes
+
+- Fixes floating point rounding error in Monitor tick labels (#24)
+
 ## [[v0.1.6]](https://github.com/mlange-42/ark-pixel/compare/v0.1.5...v0.1.6)
 
 ### Other

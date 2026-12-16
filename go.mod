@@ -5,7 +5,7 @@ go 1.25.0
 require (
 	github.com/gopxl/pixel/v2 v2.1.0
 	github.com/mazznoer/colorgrad v0.11.1
-	github.com/mlange-42/ark v0.8.0
+	github.com/mlange-42/ark v0.8.4
 	github.com/mlange-42/ark-tools v0.3.1
 	github.com/stretchr/testify v1.11.1
 	golang.org/x/image v0.39.0

@@ -265,7 +265,7 @@ func (m *Monitor) drawArchetypeScales(win *opengl.Window, x, y, w float64, max i
 		dr.Line(1)
 		dr.Reset()
 
-		val := i * int(step)
+		val := i * int(math.Round(step))
 		m.text.Clear()
 		_, _ = fmt.Fprintf(m.text, "%d", val)
 		m.text.Draw(win, px.IM.Moved(px.V(math.Floor(x+xi*drawStep-m.text.Bounds().W()/2), y+10)))

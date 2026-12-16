@@ -63,3 +63,25 @@ func TestCalcTps(t *testing.T) {
 	tps = calcTps(12345, true)
 	assert.Equal(t, 12345.0, tps)
 }
+
+func TestCalcTicksStep(t *testing.T) {
+	tests := []struct {
+		max      float64
+		expected float64
+	}{
+		// Regression: these were slightly too small due to floating point error.
+		{800_000, 200_000},
+		{1_500_000, 500_000},
+		{5_000_000, 1_000_000},
+		// Step selection.
+		{10, 2},
+		{1000, 200},
+		{100_000, 20_000},
+		{10_000_000, 2_000_000},
+	}
+
+	for _, tt := range tests {
+		// Exact comparison is intended, a tolerance would hide the regression.
+		assert.Equal(t, tt.expected, calcTicksStep(tt.max, 8), "max = %.0f", tt.max)
+	}
+}
